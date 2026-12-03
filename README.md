@@ -6,6 +6,7 @@ npm i express
 npm i ejs
 npm i mongoose
 npm i method-override
+npm i ejs-mate
 
 
 ## Procedure
