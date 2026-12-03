@@ -8,9 +8,15 @@ const listingSchema = new Schema({
     },
     description: String,
     image: {
-        type: String,
-        default: "https://unsplash.com/photos/seashore-during-golden-hour-KMn4VEeEPR8",
-        set: (v) => v === "" ? "https://unsplash.com/photos/seashore-during-golden-hour-KMn4VEeEPR8" : v,
+        filename: {
+            type: String,
+            default: "listingImages"
+        },
+        url : {
+            type: String,
+            default: "https://unsplash.com/photos/seashore-during-golden-hour-KMn4VEeEPR8",
+            set: (v) => v === "" ? "https://unsplash.com/photos/seashore-during-golden-hour-KMn4VEeEPR8" : v,
+        }
     },
     price: Number,
     location: String,
